@@ -1,0 +1,32 @@
+# dbt artifacts and local profiles (contains credentials)
+target/
+logs/
+dbt_packages/
+profiles.yml
+
+# Environment variables and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter & data artifacts
+.ipynb_checkpoints/
+*.parquet
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
